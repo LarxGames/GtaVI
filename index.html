@@ -16,7 +16,7 @@ nav ul{display:flex;gap:22px;list-style:none;font-size:.85rem;letter-spacing:2px
 nav ul a:hover{color:var(--cyan);text-shadow:0 0 10px var(--cyan)}
 /* HERO */
 .hero{position:relative;height:100vh;min-height:620px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;overflow:hidden;background:#1a0536}
-.hero-bg{position:absolute;inset:0;background:url("images/xbs_splash.png") center/cover no-repeat;animation:kb 22s ease-in-out infinite alternate,fadein 1.6s ease both}
+.hero-bg{position:absolute;inset:0;background:url("xbs_splash.png") center/cover no-repeat;animation:kb 22s ease-in-out infinite alternate,fadein 1.6s ease both}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
 @keyframes fadein{from{opacity:0;filter:brightness(2.5) blur(8px)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,4,24,.35) 0%,transparent 30%,transparent 55%,rgba(11,4,24,.92) 100%);pointer-events:none}
@@ -142,14 +142,14 @@ footer{text-align:center;padding:40px 5vw;font-size:.75rem;border-top:1px solid 
   <p class="lead rv">GTA VI dünyasından en güncel gelişmeler. (Haberleri aşağıdaki kartlardan kendi içeriğinle değiştirebilirsin.)</p>
   <div class="news">
     <article class="card big rv">
-      <img class="art" src="images/news1.jpg" alt="Vice City" loading="lazy">
+      <img class="art" src="news1.jpg" alt="Vice City" loading="lazy">
       <div class="t"><small>KORSAN SÜRÜM · LANSMAN</small><h3>GTA VI Korsan sürüm (Xbox Build, 20 Kasım 2026'da Cyberleek tarafındaz sızdırıldı.</h3><p>Fakat içinde bir tek ana exe'si verilmedi. Fakay 23 kasım 2026 cyberleek kış hediyesi ana exe dosyasımı verdi.</p><time>Kasım 2026</time></div>
     </article>
-    <article class="card rv"><img class="nimg" src="images/news2.jpg" alt="" loading="lazy"><small>SATIŞ</small><h3>AMA BİR SORUN VARDI.</h3><p>Ana exe dosyasını xbox dosyasına atsan bile çalıştırlamadı.</p><time>23 kasım 2026</time></article>
-    <article class="card rv"><img class="nimg" src="images/news3.jpg" alt="" loading="lazy"><small>KOLEKSİYON</small><h3>Bundan sonra bağımsız geliştiricilerde görev!</h3><p>Bazı geliştiricler Darner gibi port üretmeye başladılar.</p><time>26 Kasım 2026</time></article>
-    <article class="card rv"><img class="nimg" src="images/news4.jpg" alt="" loading="lazy"><small>MÜZİK</small><h3>Bu portlar sayesinde oyunu oynayabilirsiniz!</h3><p>Darner gibi portler Xboxun yazılım dilini x86,x64 bilgsayarın anlıyacağı dile çevirirler.</p><time>1 aralık 2026</time></article>
-    <article class="card rv"><img class="nimg" src="images/news5.jpg" alt="" loading="lazy"><small>PC</small><h3>Take-Two, Maalesef GitHub'ta tamı tamına 3.007 Proje kapatırdı</h3><p>Şirket, izinsiz port çalışmalarıyla ilişkili binlerce depoyu hedefleyen telif bildirimleri gönderdi.</p><time>2 Aralık 2026</time></article>
-    <article class="card rv"><img class="nimg" src="images/news6.jpg" alt="" loading="lazy"><small>PAZAR</small><h3>Lansman konsol oyuncu aktivitesini ciddi şekilde etkiledi</h3><p>Yeni tahminler, oyunun çıkışının konsol pazarındaki oyuncu etkinliğini belirgin biçimde artırdığını gösteriyor.</p><time>3 Aralık 2026</time></article>
+    <article class="card rv"><img class="nimg" src="news2.jpg" alt="" loading="lazy"><small>SATIŞ</small><h3>AMA BİR SORUN VARDI.</h3><p>Ana exe dosyasını xbox dosyasına atsan bile çalıştırlamadı.</p><time>23 kasım 2026</time></article>
+    <article class="card rv"><img class="nimg" src="news3.jpg" alt="" loading="lazy"><small>KOLEKSİYON</small><h3>Bundan sonra bağımsız geliştiricilerde görev!</h3><p>Bazı geliştiricler Darner gibi port üretmeye başladılar.</p><time>26 Kasım 2026</time></article>
+    <article class="card rv"><img class="nimg" src="news4.jpg" alt="" loading="lazy"><small>MÜZİK</small><h3>Bu portlar sayesinde oyunu oynayabilirsiniz!</h3><p>Darner gibi portler Xboxun yazılım dilini x86,x64 bilgsayarın anlıyacağı dile çevirirler.</p><time>1 aralık 2026</time></article>
+    <article class="card rv"><img class="nimg" src="news5.jpg" alt="" loading="lazy"><small>PC</small><h3>Take-Two, Maalesef GitHub'ta tamı tamına 3.007 Proje kapatırdı</h3><p>Şirket, izinsiz port çalışmalarıyla ilişkili binlerce depoyu hedefleyen telif bildirimleri gönderdi.</p><time>2 Aralık 2026</time></article>
+    <article class="card rv"><img class="nimg" src="news6.jpg" alt="" loading="lazy"><small>PAZAR</small><h3>Lansman konsol oyuncu aktivitesini ciddi şekilde etkiledi</h3><p>Yeni tahminler, oyunun çıkışının konsol pazarındaki oyuncu etkinliğini belirgin biçimde artırdığını gösteriyor.</p><time>3 Aralık 2026</time></article>
   </div>
 </section>
 
@@ -159,16 +159,16 @@ footer{text-align:center;padding:40px 5vw;font-size:.75rem;border-top:1px solid 
   <div class="gal">
 
     <!-- KENDİ GÖRSELİN: svg yerine <img src="gorsel1.jpg" alt="..."> koy -->
-    <div class="shot rv"><img src="images/g1.jpg" alt="Ambrosia" loading="lazy"><span>Ambrosia</span></div>
+    <div class="shot rv"><img src="g1.jpg" alt="Ambrosia" loading="lazy"><span>Ambrosia</span></div>
 
     <!-- KENDİ GÖRSELİN: <img src="gorsel2.jpg" alt="..."> -->
-    <div class="shot rv"><img src="images/g2.jpg" alt="Port Gellhorn" loading="lazy"><span>Port Gellhorn</span></div>
+    <div class="shot rv"><img src="g2.jpg" alt="Port Gellhorn" loading="lazy"><span>Port Gellhorn</span></div>
 
     <!-- KENDİ GÖRSELİN: <img src="gorsel3.jpg" alt="..."> -->
-    <div class="shot rv"><img src="images/g3.jpg" alt="Grassrivers" loading="lazy"><span>Grassrivers</span></div>
+    <div class="shot rv"><img src="g3.jpg" alt="Grassrivers" loading="lazy"><span>Grassrivers</span></div>
 
     <!-- KENDİ GÖRSELİN: <img src="gorsel4.jpg" alt="..."> -->
-    <div class="shot rv"><img src="images/g4.jpg" alt="Mount Kalaga" loading="lazy"><span>Mount Kalaga Ulusal Parkı</span></div>
+    <div class="shot rv"><img src="g4.jpg" alt="Mount Kalaga" loading="lazy"><span>Mount Kalaga Ulusal Parkı</span></div>
   </div>
 </section>
 
@@ -176,8 +176,8 @@ footer{text-align:center;padding:40px 5vw;font-size:.75rem;border-top:1px solid 
   <h2 class="rv">Baş <em>Karakterler</em></h2>
   <p class="lead rv">Serinin ilk kadın başrolüyle birlikte iki ana karakter.</p>
   <div class="chars">
-    <div class="char rv"><img src="images/jason.jpg" alt="Jason Duval" loading="lazy"><h3>JASON DUVAL</h3><p>Leonida'nın karanlık işlerine bulaşan, sadakatini sonuna kadar koruyan karakter.</p></div>
-    <div class="char rv"><img src="images/lucia.jpg" alt="Lucia Caminos" loading="lazy"><h3>LUCIA CAMINOS</h3><p>Zorlu geçmişinden sıyrılıp kendi yolunu çizmeye çalışan cesur ve kararlı kahraman.</p></div>
+    <div class="char rv"><img src="jason.jpg" alt="Jason Duval" loading="lazy"><h3>JASON DUVAL</h3><p>Leonida'nın karanlık işlerine bulaşan, sadakatini sonuna kadar koruyan karakter.</p></div>
+    <div class="char rv"><img src="lucia.jpg" alt="Lucia Caminos" loading="lazy"><h3>LUCIA CAMINOS</h3><p>Zorlu geçmişinden sıyrılıp kendi yolunu çizmeye çalışan cesur ve kararlı kahraman.</p></div>
   </div>
 </section>
 
