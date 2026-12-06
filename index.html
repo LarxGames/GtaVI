@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA VI Haber | Vice City</title>
+<style>
+:root{--pink:#ff2d95;--orange:#ff8a2b;--cyan:#22e6ff;--purple:#2a0a4a;--dark:#0b0418;--txt:#fff4fb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--dark);color:var(--txt);font-family:"Segoe UI",Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:rgba(11,4,24,.7);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,45,149,.3)}
+.logo{font-weight:900;letter-spacing:3px;font-size:1.2rem;background:linear-gradient(90deg,var(--orange),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav ul{display:flex;gap:22px;list-style:none;font-size:.85rem;letter-spacing:2px;text-transform:uppercase}
+nav ul a:hover{color:var(--cyan);text-shadow:0 0 10px var(--cyan)}
+/* HERO */
+.hero{position:relative;height:100vh;min-height:620px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;overflow:hidden;background:#1a0536}
+.hero-bg{position:absolute;inset:0;background:url("images/xbs_splash.png") center/cover no-repeat;animation:kb 22s ease-in-out infinite alternate,fadein 1.6s ease both}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
+@keyframes fadein{from{opacity:0;filter:brightness(2.5) blur(8px)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,4,24,.35) 0%,transparent 30%,transparent 55%,rgba(11,4,24,.92) 100%);pointer-events:none}
+.scan{position:absolute;inset:0;z-index:3;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 3px);mix-blend-mode:overlay}
+.glint{position:absolute;top:0;left:-60%;width:40%;height:100%;z-index:3;background:linear-gradient(100deg,transparent,rgba(255,255,255,.22),transparent);transform:skewX(-20deg);animation:glint 7s ease-in-out infinite 2s}
+@keyframes glint{0%{left:-60%}35%,100%{left:140%}}
+.hero-c{position:relative;z-index:5;padding:0 20px 46px}
+.hero-c .tag{margin-bottom:0}
+.tag{display:inline-block;padding:6px 18px;border:1px solid var(--cyan);color:var(--cyan);letter-spacing:4px;font-size:.75rem;border-radius:30px;margin-bottom:18px;animation:flick 4s infinite;text-shadow:0 0 8px var(--cyan)}
+@keyframes flick{0%,92%,100%{opacity:1}94%{opacity:.3}96%{opacity:1}98%{opacity:.4}}
+.cta{display:inline-block;margin-top:28px;padding:14px 38px;font-weight:800;letter-spacing:3px;background:linear-gradient(90deg,var(--pink),var(--orange));border-radius:4px;box-shadow:0 0 30px rgba(255,45,149,.7);transition:.3s}
+.cta:hover{transform:translateY(-3px) scale(1.05);box-shadow:0 0 50px rgba(255,138,43,.9)}
+.counter{display:flex;gap:14px;justify-content:center;margin-top:0;flex-wrap:wrap}
+.counter div{background:rgba(11,4,24,.55);border:1px solid rgba(255,255,255,.25);padding:10px 18px;border-radius:8px;min-width:78px;backdrop-filter:blur(6px)}
+.counter b{display:block;font-size:1.8rem;color:var(--cyan)}
+.counter span{font-size:.65rem;letter-spacing:2px;text-transform:uppercase}
+
+/* BUTONLAR */
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.cta.alt{background:rgba(11,4,24,.65);border:2px solid var(--cyan);color:var(--cyan);box-shadow:0 0 24px rgba(34,230,255,.4)}
+.cta.alt:hover{background:var(--cyan);color:#0b0418}
+.btns{gap:10px}.btns .cta{margin-top:20px;padding:12px 22px;font-size:.8rem;letter-spacing:2px}
+.cta.hb{display:inline-flex;align-items:center;gap:10px;color:#fff}
+.cta.hb svg{width:20px;height:20px;fill:#fff}
+.cta.dcb{background:#5865f2;box-shadow:0 0 28px rgba(88,101,242,.7)}
+.cta.ttb{background:linear-gradient(90deg,#fe2c55,#25f4ee);box-shadow:0 0 28px rgba(254,44,85,.6)}
+.cta.dcb:hover{box-shadow:0 0 50px rgba(88,101,242,1)}
+.cta.ttb:hover{box-shadow:0 0 50px rgba(37,244,238,.9)}
+.social{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:0 0 22px}
+.social a{display:flex;align-items:center;gap:10px;padding:12px 24px;border-radius:40px;font-weight:700;letter-spacing:1px;font-size:.9rem;transition:.3s;opacity:1}
+.social a svg{width:22px;height:22px;fill:#fff}
+.social .dc{background:#5865f2;box-shadow:0 0 22px rgba(88,101,242,.6)}
+.social .tt{background:linear-gradient(90deg,#fe2c55,#25f4ee);box-shadow:0 0 22px rgba(254,44,85,.5)}
+.social a:hover{transform:translateY(-4px) scale(1.05)}
+footer{opacity:1}
+footer .legal{opacity:.6}
+/* TICKER */
+.ticker{background:var(--pink);overflow:hidden;white-space:nowrap;padding:10px 0;font-weight:800;letter-spacing:2px;font-size:.85rem}
+.ticker div{display:inline-block;animation:tick 35s linear infinite}
+@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:90px 5vw}
+h2{font-size:clamp(1.8rem,5vw,3rem);letter-spacing:4px;text-transform:uppercase;margin-bottom:10px}
+h2 em{font-style:normal;color:var(--pink);text-shadow:0 0 20px var(--pink)}
+.lead{opacity:.75;margin-bottom:40px;max-width:640px}
+/* NEWS */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px}
+.card{background:linear-gradient(160deg,rgba(255,45,149,.14),rgba(34,230,255,.07));border:1px solid rgba(255,45,149,.35);border-radius:14px;padding:26px;position:relative;overflow:hidden;transition:.35s}
+.card:hover{transform:translateY(-8px);border-color:var(--cyan);box-shadow:0 12px 40px rgba(34,230,255,.25)}
+.card::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.18),transparent);transition:.7s}
+.card:hover::after{left:140%}
+.card small{color:var(--orange);letter-spacing:2px;font-weight:700}
+.card h3{margin:10px 0;font-size:1.15rem}
+.card p{opacity:.8;font-size:.92rem;line-height:1.55}
+.card time{display:block;margin-top:14px;font-size:.75rem;opacity:.55}
+.card.big{grid-column:1/-1;display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.card.big .art{flex:1 1 280px;height:200px;border-radius:10px}
+.card.big div.t{flex:1 1 300px}
+.card .nimg{display:block;width:calc(100% + 52px);margin:-26px -26px 18px;height:180px;object-fit:cover;transition:transform .6s}
+.card:hover .nimg{transform:scale(1.07)}
+.card{overflow:hidden}
+.card.big .art{object-fit:cover;width:100%;max-width:520px}
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:1s cubic-bezier(.2,.8,.2,1)}
+.rv.on{opacity:1;transform:none}
+/* GALLERY */
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.shot{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:2px solid rgba(255,255,255,.15);transition:.4s;cursor:pointer}
+.shot img{transition:transform .8s}.shot:hover img{transform:scale(1.08)}
+.shot:hover{transform:scale(1.04) rotate(-.6deg);border-color:var(--pink);box-shadow:0 0 40px rgba(255,45,149,.6);z-index:2}
+.shot svg,.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot span{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+/* CHARACTERS */
+.chars{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.char{padding:20px;border-radius:14px;text-align:center;border:1px solid rgba(255,255,255,.2);background:radial-gradient(circle at 50% 0%,rgba(255,45,149,.35),transparent 70%),#150826}
+.char img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;box-shadow:0 10px 40px rgba(255,45,149,.35);transition:.5s}.char:hover img{transform:scale(1.03) rotate(-.5deg)}
+@keyframes float{50%{transform:translateY(-10px)}}
+.char h3{letter-spacing:4px;margin:12px 0 6px}
+.char p{opacity:.75;font-size:.9rem}
+/* INFO */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.fact{padding:22px;border-left:4px solid var(--cyan);background:rgba(255,255,255,.05);border-radius:0 10px 10px 0}
+.fact b{display:block;color:var(--cyan);font-size:1.4rem}
+footer{text-align:center;padding:40px 5vw;font-size:.75rem;border-top:1px solid rgba(255,45,149,.3);line-height:1.7}
+@media(max-width:700px){nav ul{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">GTA VI · NEWS</div>
+  <ul><li><a href="#haberler">Haberler</a></li><li><a href="#galeri">Galeri</a></li><li><a href="#karakterler">Karakterler</a></li><li><a href="#bilgi">Bilgi</a></li></ul>
+</nav>
+
+<header class="hero">
+  <div class="hero-bg" role="img" aria-label="Grand Theft Auto VI"></div>
+  <div class="scan"></div><div class="glint"></div>
+  <div class="hero-c">
+    <div class="counter">
+      <div><b id="d">0</b><span>Gün</span></div>
+      <div><b id="h">0</b><span>Saat</span></div>
+      <div><b id="m">0</b><span>Dakika</span></div>
+      <div><b id="s">0</b><span>Saniye</span></div>
+    </div>
+    <p id="clab" style="margin-top:10px;font-size:.75rem;letter-spacing:2px;opacity:.9">12 ARALIK 2026 00:00'DAN BERİ GEÇEN SÜRE</p>
+    <div class="btns">
+      <a class="cta" href="#haberler">SON HABERLER</a>
+      <a class="cta alt" href="https://www.cyberleek.cc/" target="_blank" rel="noopener noreferrer">CYBERLEEK RESMİ SİTESİ (VPN İLE GİRMENİZ ÖNERİLİR) ↗</a>
+      <a class="cta hb dcb" href="https://discord.gg/FAuMCWzRV" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18 18 0 0 0-6.4 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 0 13.5.3 18a19.9 19.9 0 0 0 6 3l.7-1.1c-.7-.3-1.300-.6-2-1l.5-.4a14.200 14.200 0 0 0 12.200 0l.5.400c-.600.400-1.300.700-2 1l.7 1.100a19.900 19.900 0 0 0 6-3c.4-5.200-.7-9.700-3.600-13.600ZM8.700 15.300c-1.200 0-2.100-1.100-2.100-2.400s.9-2.400 2.100-2.400 2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400Zm6.600 0c-1.200 0-2.100-1.100-2.100-2.400s.9-2.400 2.100-2.400 2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400Z"/></svg> DISCORD</a>
+      <a class="cta hb ttb" href="https://www.tiktok.com/@ltsmuhammet?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path d="M19.600 6.800a4.800 4.800 0 0 1-3.800-4.300h-3.300v13.300a2.800 2.800 0 1 1-2-2.700V9.700a6.100 6.100 0 1 0 5.300 6V9.100a8 8 0 0 0 3.800 1.200V7a4.800 4.800 0 0 1 0-.2Z"/></svg> TIKTOK</a>
+      <a class="cta hb dcb" href="magnet:?xt=urn:btih:465d6a0eac381e68ca77115f44f19f0c968b9590&tr=udp://open.tracker.cl:1337/announce" target="_blank" rel="noopener noreferrer">Oyun Dosyası</a>
+      <a class="cta hb dcb" href="magnet:?xt=urn:btih:f47564105e54b1a327b46dcdcdd917b4c89b2269& dn=early_xmas.zip&xl=57145661&tr=udp://open.tracker.cl:1337/announce" target="_blank" rel="noopener noreferrer">Exe dosyası</a>
+      <a class="cta hb dcb" href="https://github.com/tyr0nsur/Darner/releases/tag/v2026.12.03.01" target="_blank" rel="noopener noreferrer">Darner (PORT)</a>
+      <a class="cta hb ttb" href="https://github.com/gamingwithhomie/larp/releases/tag/v1.2.0" target="_blank" rel="noopener noreferrer">Larp (PORT YENI)</a>
+    </div>
+  </div>
+</header>
+
+<div class="ticker"><div id="tk"></div></div>
+
+<section id="haberler">
+  <h2 class="rv">Son <em>Haberler</em></h2>
+  <p class="lead rv">GTA VI dünyasından en güncel gelişmeler. (Haberleri aşağıdaki kartlardan kendi içeriğinle değiştirebilirsin.)</p>
+  <div class="news">
+    <article class="card big rv">
+      <img class="art" src="images/news1.jpg" alt="Vice City" loading="lazy">
+      <div class="t"><small>KORSAN SÜRÜM · LANSMAN</small><h3>GTA VI Korsan sürüm (Xbox Build, 20 Kasım 2026'da Cyberleek tarafındaz sızdırıldı.</h3><p>Fakat içinde bir tek ana exe'si verilmedi. Fakay 23 kasım 2026 cyberleek kış hediyesi ana exe dosyasımı verdi.</p><time>Kasım 2026</time></div>
+    </article>
+    <article class="card rv"><img class="nimg" src="images/news2.jpg" alt="" loading="lazy"><small>SATIŞ</small><h3>AMA BİR SORUN VARDI.</h3><p>Ana exe dosyasını xbox dosyasına atsan bile çalıştırlamadı.</p><time>23 kasım 2026</time></article>
+    <article class="card rv"><img class="nimg" src="images/news3.jpg" alt="" loading="lazy"><small>KOLEKSİYON</small><h3>Bundan sonra bağımsız geliştiricilerde görev!</h3><p>Bazı geliştiricler Darner gibi port üretmeye başladılar.</p><time>26 Kasım 2026</time></article>
+    <article class="card rv"><img class="nimg" src="images/news4.jpg" alt="" loading="lazy"><small>MÜZİK</small><h3>Bu portlar sayesinde oyunu oynayabilirsiniz!</h3><p>Darner gibi portler Xboxun yazılım dilini x86,x64 bilgsayarın anlıyacağı dile çevirirler.</p><time>1 aralık 2026</time></article>
+    <article class="card rv"><img class="nimg" src="images/news5.jpg" alt="" loading="lazy"><small>PC</small><h3>Take-Two, Maalesef GitHub'ta tamı tamına 3.007 Proje kapatırdı</h3><p>Şirket, izinsiz port çalışmalarıyla ilişkili binlerce depoyu hedefleyen telif bildirimleri gönderdi.</p><time>2 Aralık 2026</time></article>
+    <article class="card rv"><img class="nimg" src="images/news6.jpg" alt="" loading="lazy"><small>PAZAR</small><h3>Lansman konsol oyuncu aktivitesini ciddi şekilde etkiledi</h3><p>Yeni tahminler, oyunun çıkışının konsol pazarındaki oyuncu etkinliğini belirgin biçimde artırdığını gösteriyor.</p><time>3 Aralık 2026</time></article>
+  </div>
+</section>
+
+<section id="galeri" style="background:linear-gradient(180deg,var(--dark),#1a0536)">
+  <h2 class="rv">Oyun İçi <em>Görseller</em></h2>
+  <p class="lead rv">Leonida eyaletinin farklı bölgelerinden oyun içi görüntüler.</p>
+  <div class="gal">
+
+    <!-- KENDİ GÖRSELİN: svg yerine <img src="gorsel1.jpg" alt="..."> koy -->
+    <div class="shot rv"><img src="images/g1.jpg" alt="Ambrosia" loading="lazy"><span>Ambrosia</span></div>
+
+    <!-- KENDİ GÖRSELİN: <img src="gorsel2.jpg" alt="..."> -->
+    <div class="shot rv"><img src="images/g2.jpg" alt="Port Gellhorn" loading="lazy"><span>Port Gellhorn</span></div>
+
+    <!-- KENDİ GÖRSELİN: <img src="gorsel3.jpg" alt="..."> -->
+    <div class="shot rv"><img src="images/g3.jpg" alt="Grassrivers" loading="lazy"><span>Grassrivers</span></div>
+
+    <!-- KENDİ GÖRSELİN: <img src="gorsel4.jpg" alt="..."> -->
+    <div class="shot rv"><img src="images/g4.jpg" alt="Mount Kalaga" loading="lazy"><span>Mount Kalaga Ulusal Parkı</span></div>
+  </div>
+</section>
+
+<section id="karakterler">
+  <h2 class="rv">Baş <em>Karakterler</em></h2>
+  <p class="lead rv">Serinin ilk kadın başrolüyle birlikte iki ana karakter.</p>
+  <div class="chars">
+    <div class="char rv"><img src="images/jason.jpg" alt="Jason Duval" loading="lazy"><h3>JASON DUVAL</h3><p>Leonida'nın karanlık işlerine bulaşan, sadakatini sonuna kadar koruyan karakter.</p></div>
+    <div class="char rv"><img src="images/lucia.jpg" alt="Lucia Caminos" loading="lazy"><h3>LUCIA CAMINOS</h3><p>Zorlu geçmişinden sıyrılıp kendi yolunu çizmeye çalışan cesur ve kararlı kahraman.</p></div>
+  </div>
+</section>
+
+<section id="bilgi" style="background:#150826">
+  <h2 class="rv">Hızlı <em>Bilgi</em></h2>
+  <div class="facts" style="margin-top:30px">
+    <div class="fact rv"><b>12 Kasım 2026</b>Çıkış tarihi</div>
+    <div class="fact rv"><b>PC</b>Platform</div>
+    <div class="fact rv"><b>Cyberleek</b>Credit</div>
+    <div class="fact rv"><b>Larx & Ltsmuhammed</b>Geliştirici</div>
+  </div>
+</section>
+
+<footer>
+  <div class="social">
+    <!-- LİNKLERİ KENDİ ADRESLERİNLE DEĞİŞTİR -->
+    <a class="dc" href="https://discord.gg/SUNUCU_KODUN" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18 18 0 0 0-6.4 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 0 13.5.3 18a19.9 19.9 0 0 0 6 3l.7-1.1c-.7-.3-1.300-.6-2-1l.5-.4a14.200 14.200 0 0 0 12.200 0l.5.400c-.600.400-1.300.700-2 1l.7 1.100a19.900 19.900 0 0 0 6-3c.4-5.200-.7-9.700-3.600-13.600ZM8.700 15.300c-1.200 0-2.100-1.100-2.100-2.400s.9-2.400 2.100-2.400 2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400Zm6.600 0c-1.200 0-2.100-1.100-2.100-2.400s.9-2.400 2.100-2.400 2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400Z"/></svg>Discord Sunucumuz</a>
+    <a class="tt" href="https://www.tiktok.com/@KULLANICI_ADIN" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path d="M19.600 6.800a4.800 4.800 0 0 1-3.800-4.300h-3.300v13.300a2.800 2.800 0 1 1-2-2.700V9.700a6.100 6.100 0 1 0 5.300 6V9.100a8 8 0 0 0 3.800 1.200V7a4.800 4.800 0 0 1 0-.2Z"/></svg>TikTok Profilimiz</a>
+    <a class="dc" style="background:#e8002d;box-shadow:0 0 22px rgba(232,0,45,.5)" href="https://www.rockstargames.com" target="_blank" rel="noopener noreferrer">Cyberleek</a>
+  </div>
+  <div class="legal">Bu Bir yardım sitesidir..</div>
+</footer>
+
+<script>
+// Yıldızlar
+// Lansmandan beri geçen süre
+var L=new Date('2026-12-12T00:00:00+03:00').getTime();
+function tick(){var t=Math.max(0,Date.now()-L)/1000;
+ document.getElementById('d').textContent=Math.floor(t/86400);
+ document.getElementById('h').textContent=Math.floor(t%86400/3600);
+ document.getElementById('m').textContent=Math.floor(t%3600/60);
+ document.getElementById('s').textContent=Math.floor(t%60);}
+function lab(){document.getElementById('clab').textContent=Date.now()<L?"SAYAÇ 12 ARALIK 2026 00:00'DA BAŞLAYACAK":"12 ARALIK 2026 00:00'DAN BERİ GEÇEN SÜRE";}
+tick();lab();setInterval(function(){tick();lab();},1000);
+
+// Kayan şerit
+var items=['GTA VI ÇIKTI','PANINI SPOR KARTLARI ARALIK 2026','ORİJİNAL SKOR 11 ARALIK','VICE CITY SENİ BEKLİYOR','LUCIA & JASON'];
+var s=items.join('  ✦  ')+'  ✦  ';document.getElementById('tk').textContent=s+s+s+s;
+// Kaydırınca beliren öğeler
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target);}});},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(e,i){e.style.transitionDelay=(i%3)*0.1+'s';io.observe(e);});
+</script>
+</body>
+</html>
